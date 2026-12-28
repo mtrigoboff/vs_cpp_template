@@ -1,0 +1,43 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "run",
+			"type": "cppdbg",
+			"request": "launch",
+			"program": "${workspaceFolder}/app",
+			"stopAtEntry": false,
+			"cwd": "${workspaceFolder}",
+			"environment": [],
+			"externalConsole": false,
+			"MIMode": "lldb",
+			"preLaunchTask": "C/C++: clang++ build folder"
+		}
+		{
+			"name": "app args",
+			"type": "cppdbg",
+			"request": "launch",
+			"program": "${workspaceFolder}/app",
+			"args": ["${input:appArg1}", "${input:appArg2}"],
+			"stopAtEntry": false,
+			"cwd": "${workspaceFolder}",
+			"environment": [],
+			"externalConsole": false,
+			"MIMode": "lldb",
+			"preLaunchTask": "C/C++: clang++ build folder"
+		}
+	],
+	"inputs": [
+		{
+			"id": "appArg1",
+			"type": "promptString",
+			"description": "enter app arg 1",
+			"default": ""
+		}
+		{
+			"id": "appArg2",
+			"type": "promptString",
+			"description": "enter app arg 2",
+			"default": ""
+		}
+}
