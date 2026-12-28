@@ -12,7 +12,7 @@
 			"externalConsole": false,
 			"MIMode": "lldb",
 			"preLaunchTask": "C/C++: clang++ build folder"
-		}
+		},
 		{
 			"name": "app args",
 			"type": "cppdbg",
@@ -33,11 +33,12 @@
 			"type": "promptString",
 			"description": "enter app arg 1",
 			"default": ""
-		}
+		},
 		{
 			"id": "appArg2",
 			"type": "promptString",
 			"description": "enter app arg 2",
 			"default": ""
 		}
+	]
 }
