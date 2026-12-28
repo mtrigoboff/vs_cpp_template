@@ -2,7 +2,7 @@
 	"version": "0.2.0",
 	"configurations": [
 		{
-			"name": "no app args",
+			"name": "0 app args",
 			"type": "cppdbg",
 			"request": "launch",
 			"program": "${workspaceFolder}/app",
