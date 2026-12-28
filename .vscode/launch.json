@@ -2,7 +2,7 @@
 	"version": "0.2.0",
 	"configurations": [
 		{
-			"name": "run",
+			"name": "no app args",
 			"type": "cppdbg",
 			"request": "launch",
 			"program": "${workspaceFolder}/app",
@@ -14,7 +14,20 @@
 			"preLaunchTask": "C/C++: clang++ build folder"
 		},
 		{
-			"name": "app args",
+			"name": "1 app arg",
+			"type": "cppdbg",
+			"request": "launch",
+			"program": "${workspaceFolder}/app",
+			"args": ["${input:appArg1}"],
+			"stopAtEntry": false,
+			"cwd": "${workspaceFolder}",
+			"environment": [],
+			"externalConsole": false,
+			"MIMode": "lldb",
+			"preLaunchTask": "C/C++: clang++ build folder"
+		}
+		{
+			"name": "2 app args",
 			"type": "cppdbg",
 			"request": "launch",
 			"program": "${workspaceFolder}/app",
